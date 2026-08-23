@@ -4,7 +4,7 @@
 
 @section('content')
 <div class="admin-card ">
-    <h2>Welcome to AURA Admin</h2>
+    <h2>Clothing Brand Dashboard</h2>
     <p>This is your control center. Manage users, update frontend styling, and view analytics here.</p>
 </div>
 <div class="admin-card " style="animation-delay: 0.1s;">
