@@ -26,7 +26,7 @@
         table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
         th, td { text-align: left; padding: 1rem; border-bottom: 1px solid var(--color-border); }
         th { color: var(--color-text-muted); font-weight: 500; }
-        .badge { display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
+        .badge { position: relative; top: auto; left: auto; transform: none; display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; }
         .badge.admin { background-color: rgba(212, 175, 55, 0.2); color: var(--color-gold); }
         .badge.user { background-color: rgba(160, 160, 160, 0.2); color: var(--color-text-muted); }
     </style>
