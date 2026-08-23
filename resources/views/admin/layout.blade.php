@@ -9,7 +9,8 @@
     <style>
         body { display: flex; height: 100vh; overflow: hidden; }
         .sidebar { width: 250px; background-color: var(--color-bg-alternate); border-right: 1px solid var(--color-border); padding: 2rem 1rem; display: flex; flex-direction: column; }
-        .sidebar-logo { font-family: var(--font-heading); font-size: 2rem; color: var(--color-gold); font-weight: 700; text-align: center; margin-bottom: 2rem; letter-spacing: 2px; }
+        .sidebar-logo { display: block; font-family: var(--font-heading); font-size: 2rem; color: var(--color-gold); font-weight: 700; text-align: center; margin-bottom: 2rem; letter-spacing: 2px; text-decoration: none; transition: var(--transition-smooth); }
+        .sidebar-logo:hover { opacity: 0.85; color: var(--color-gold); }
         .sidebar-menu { list-style: none; padding: 0; margin: 0; flex-grow: 1; }
         .sidebar-menu li { margin-bottom: 0.5rem; }
         .sidebar-menu a { display: block; padding: 0.75rem 1rem; color: var(--color-text-main); font-family: var(--font-body); text-decoration: none; border-radius: 4px; transition: var(--transition-smooth); }
@@ -32,7 +33,7 @@
 </head>
 <body>
     <aside class="sidebar">
-        <div class="sidebar-logo">AURA</div>
+        <a href="{{ route('admin.dashboard') }}" class="sidebar-logo">AURA</a>
         <ul class="sidebar-menu">
             <li><a href="{{ route('admin.dashboard') }}" class="{{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">Dashboard</a></li>
             <li><a href="{{ route('admin.users') }}" class="{{ request()->routeIs('admin.users*') ? 'active' : '' }}">Users Management</a></li>
